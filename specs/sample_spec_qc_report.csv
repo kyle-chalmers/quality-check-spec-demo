@@ -1,0 +1,4 @@
+part_number,wire,length,tolerance,approved_length,status,reasons
+PN-002,Wire_2,36.0,1.0,,FAIL,LONGER_THAN_RULE
+PN-003,Wire_1,26.0,0.5,,FAIL,LONGER_THAN_RULE
+PN-003,Wire_3,1.5,0.25,,FAIL,SHORTER_THAN_RULE

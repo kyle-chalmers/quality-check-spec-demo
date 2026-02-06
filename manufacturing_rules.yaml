@@ -1,0 +1,20 @@
+# Manufacturing rules for wire length QC
+# Edit this file to add rules from manufacturing; no code changes needed.
+
+# Length thresholds (inches) - flag wires that exceed these
+length_thresholds:
+  max_inches: 24.0   # Flag wires longer than this (manufacturing often changes these)
+  min_inches: 2.0    # Flag wires shorter than this (unusual)
+
+# Global tolerance (inches) - used when Excel has no per-wire tolerance
+default_tolerance: 0.5
+
+# Part families or patterns to prioritize (optional)
+# Parts matching these get extra attention in the report
+focus_part_patterns: []  # e.g. ["PN-1*", "ASSY-*"]
+
+focus_part_numbers: []   # e.g. ["PN-001", "PN-002"]
+
+# Approved baseline file (optional)
+# When set, engine compares current spec to this file
+approved_baseline: "released_wire_lengths.xlsx"
